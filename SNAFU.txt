@@ -5,7 +5,7 @@
 # License: WTFPL (http://www.wtfpl.net/about/)
 # Home: https://github.com/RooneyMcNibNug/pihole-stuff
 # @ GitHub : https://raw.githubusercontent.com/RooneyMcNibNug/pihole-stuff/master/SNAFU.txt
-# Updated: 30 November 2026
+# Updated: 7 December 2026
 #
 #
 ### "i have seen many people spill their guts on-line, and i did so myself until, at last,    ###
@@ -76422,3 +76422,8 @@ clicks.notify.gl-inet.com
 api.axept.io
 api.score.axept.io
 campaigns.agentic-os.axept.io
+click.api.newsoveraudio.com
+stats.api.pexels.com
+click.images.pexels.com
+analyticsg.pexels.com
+ad.pexels.com
