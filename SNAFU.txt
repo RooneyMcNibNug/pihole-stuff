@@ -5,7 +5,7 @@
 # License: WTFPL (http://www.wtfpl.net/about/)
 # Home: https://github.com/RooneyMcNibNug/pihole-stuff
 # @ GitHub : https://raw.githubusercontent.com/RooneyMcNibNug/pihole-stuff/master/SNAFU.txt
-# Updated: 9 December 2026
+# Updated: 11 December 2026
 #
 #
 ### "i have seen many people spill their guts on-line, and i did so myself until, at last,    ###
@@ -75609,6 +75609,10 @@ core-log.uppromote.com
 uppromote.com
 pixel.uppromote.com
 monitor.uppromote.com
+www.monitor.uppromote.com
+track.monitor.uppromote.com
+js.uppromote.com
+monitor2.uppromote.com
 aff-api-test.uppromote.com
 ps-test.uppromote.com
 af-sc.uppromote.com
@@ -76428,3 +76432,9 @@ stats.api.pexels.com
 click.images.pexels.com
 analyticsg.pexels.com
 ad.pexels.com
+www.ai.pushowl.com
+ai.pushowl.com
+zuckerberg.pushowl.com
+analytics.pushowl.com
+cdn.pushowl.com
+analyticsp1l.pushowl.com
