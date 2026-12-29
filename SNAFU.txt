@@ -5,7 +5,7 @@
 # License: WTFPL (http://www.wtfpl.net/about/)
 # Home: https://github.com/RooneyMcNibNug/pihole-stuff
 # @ GitHub : https://raw.githubusercontent.com/RooneyMcNibNug/pihole-stuff/master/SNAFU.txt
-# Updated: 11 December 2026
+# Updated: 29 December 2026
 #
 #
 ### "i have seen many people spill their guts on-line, and i did so myself until, at last,    ###
@@ -76438,3 +76438,11 @@ zuckerberg.pushowl.com
 analytics.pushowl.com
 cdn.pushowl.com
 analyticsp1l.pushowl.com
+ads-dev.rapt-c-0.net
+ads-dev-alt.rapt-c-0.net
+ads.rapt-c-0.net
+ads-alt.rapt-c-0.net
+ads-dev.rapt-c-1.net
+ads-alt.rapt-c-1.net
+ads-dev-alt.rapt-c-1.net
+ads.rapt-c-1.net
